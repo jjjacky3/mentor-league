@@ -1,9 +1,9 @@
 {
   "league_name": "chuzzez",
   "season": "2026",
-  "total_weeks": 15,
-  "current_week": 14,
-  "active_week": 14,
+  "total_weeks": 16,
+  "current_week": 15,
+  "active_week": 15,
   "is_preseason": false,
   "pair_standings": [
     {
@@ -13,14 +13,14 @@
       "expert_roster_id": 1,
       "beginner_name": "skylar9ook",
       "expert_name": "drakemayeluvr1",
-      "wins": 20.5,
+      "wins": 21.5,
       "losses": 9.0,
       "ties": 1.0,
-      "points_for": 3972.66,
-      "points_against": 3511.9,
-      "weighted_score_total": 2022.25,
+      "points_for": 4140.16,
+      "points_against": 3604.5,
+      "weighted_score_total": 2072.5,
       "upsets_total": 4,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -133,12 +133,20 @@
           "points": 300.02,
           "weighted_score": 151.26,
           "upset": true
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 0.0,
+          "points": 167.5,
+          "weighted_score": 50.25,
+          "upset": false
         }
       ],
       "rank": 1,
-      "win_pct": 0.695,
-      "avg_points": 283.76,
-      "avg_weighted_score": 144.45,
+      "win_pct": 0.705,
+      "avg_points": 276.01,
+      "avg_weighted_score": 138.17,
       "is_playoff_seed": true,
       "seed": 1
     },
@@ -149,14 +157,14 @@
       "expert_roster_id": 9,
       "beginner_name": "davidleechy",
       "expert_name": "richardhermanto",
-      "wins": 17.5,
-      "losses": 12.0,
+      "wins": 18.5,
+      "losses": 13.0,
       "ties": 0.0,
-      "points_for": 3419.6,
-      "points_against": 3279.56,
-      "weighted_score_total": 1655.34,
+      "points_for": 3673.78,
+      "points_against": 3533.74,
+      "weighted_score_total": 1771.41,
       "upsets_total": 3,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -269,12 +277,20 @@
           "points": 234.4,
           "weighted_score": 110.09,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 254.18,
+          "weighted_score": 116.07,
+          "upset": false
         }
       ],
       "rank": 2,
-      "win_pct": 0.593,
-      "avg_points": 244.26,
-      "avg_weighted_score": 118.24,
+      "win_pct": 0.587,
+      "avg_points": 244.92,
+      "avg_weighted_score": 118.09,
       "is_playoff_seed": true,
       "seed": 2
     },
@@ -285,14 +301,14 @@
       "expert_roster_id": 8,
       "beginner_name": "christineypoo",
       "expert_name": "clee4144",
-      "wins": 15.5,
-      "losses": 14.0,
+      "wins": 16.5,
+      "losses": 15.0,
       "ties": 0.0,
-      "points_for": 3496.2,
-      "points_against": 3260.4,
-      "weighted_score_total": 1703.23,
+      "points_for": 3729.68,
+      "points_against": 3508.9,
+      "weighted_score_total": 1829.63,
       "upsets_total": 3,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -405,150 +421,22 @@
           "points": 239.4,
           "weighted_score": 111.88,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 233.48,
+          "weighted_score": 126.4,
+          "upset": false
         }
       ],
       "rank": 3,
-      "win_pct": 0.525,
-      "avg_points": 249.73,
-      "avg_weighted_score": 121.66,
+      "win_pct": 0.524,
+      "avg_points": 248.65,
+      "avg_weighted_score": 121.98,
       "is_playoff_seed": true,
       "seed": 3
-    },
-    {
-      "pair_id": 1,
-      "pair_name": "jacky33 & rachellee2",
-      "beginner_roster_id": 5,
-      "expert_roster_id": 6,
-      "beginner_name": "rachellee2",
-      "expert_name": "jacky33",
-      "wins": 11.5,
-      "losses": 16.0,
-      "ties": 1.0,
-      "points_for": 3078.68,
-      "points_against": 3592.78,
-      "weighted_score_total": 1399.16,
-      "upsets_total": 0,
-      "weeks_played": 14,
-      "weekly_history": [
-        {
-          "week": 1,
-          "wins": 0.0,
-          "losses": 2.0,
-          "points": 241.08,
-          "weighted_score": 114.65,
-          "upset": false
-        },
-        {
-          "week": 2,
-          "wins": 0.0,
-          "losses": 2.0,
-          "points": 182.12,
-          "weighted_score": 77.0,
-          "upset": false
-        },
-        {
-          "week": 3,
-          "wins": 0.5,
-          "losses": 1.0,
-          "points": 261.18,
-          "weighted_score": 122.77,
-          "upset": false
-        },
-        {
-          "week": 4,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 283.08,
-          "weighted_score": 135.76,
-          "upset": false
-        },
-        {
-          "week": 5,
-          "wins": 0.0,
-          "losses": 2.0,
-          "points": 212.0,
-          "weighted_score": 103.98,
-          "upset": false
-        },
-        {
-          "week": 6,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 193.84,
-          "weighted_score": 91.15,
-          "upset": false
-        },
-        {
-          "week": 7,
-          "wins": 2.0,
-          "losses": 0.0,
-          "points": 228.1,
-          "weighted_score": 118.29,
-          "upset": false
-        },
-        {
-          "week": 8,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 218.06,
-          "weighted_score": 114.68,
-          "upset": false
-        },
-        {
-          "week": 9,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 235.94,
-          "weighted_score": 104.09,
-          "upset": false
-        },
-        {
-          "week": 10,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 245.02,
-          "weighted_score": 96.55,
-          "upset": false
-        },
-        {
-          "week": 11,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 192.3,
-          "weighted_score": 79.57,
-          "upset": false
-        },
-        {
-          "week": 12,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 200.22,
-          "weighted_score": 84.87,
-          "upset": false
-        },
-        {
-          "week": 13,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 169.26,
-          "weighted_score": 65.42,
-          "upset": false
-        },
-        {
-          "week": 14,
-          "wins": 1.0,
-          "losses": 1.0,
-          "points": 216.48,
-          "weighted_score": 90.38,
-          "upset": false
-        }
-      ],
-      "rank": 4,
-      "win_pct": 0.418,
-      "avg_points": 219.91,
-      "avg_weighted_score": 99.94,
-      "is_playoff_seed": true,
-      "seed": 4
     },
     {
       "pair_id": 5,
@@ -557,14 +445,14 @@
       "expert_roster_id": 4,
       "beginner_name": "bobop1",
       "expert_name": "zimiiiiiiii",
-      "wins": 11.0,
-      "losses": 18.0,
+      "wins": 12.0,
+      "losses": 19.0,
       "ties": 0.0,
-      "points_for": 3198.96,
-      "points_against": 3521.46,
-      "weighted_score_total": 1529.52,
+      "points_for": 3375.04,
+      "points_against": 3735.04,
+      "weighted_score_total": 1614.74,
       "upsets_total": 2,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -677,12 +565,164 @@
           "points": 243.68,
           "weighted_score": 115.06,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 176.08,
+          "weighted_score": 85.22,
+          "upset": false
+        }
+      ],
+      "rank": 4,
+      "win_pct": 0.387,
+      "avg_points": 225.0,
+      "avg_weighted_score": 107.65,
+      "is_playoff_seed": true,
+      "seed": 4
+    },
+    {
+      "pair_id": 1,
+      "pair_name": "jacky33 & rachellee2",
+      "beginner_roster_id": 5,
+      "expert_roster_id": 6,
+      "beginner_name": "rachellee2",
+      "expert_name": "jacky33",
+      "wins": 11.5,
+      "losses": 17.0,
+      "ties": 1.0,
+      "points_for": 3151.38,
+      "points_against": 3687.86,
+      "weighted_score_total": 1450.05,
+      "upsets_total": 0,
+      "weeks_played": 15,
+      "weekly_history": [
+        {
+          "week": 1,
+          "wins": 0.0,
+          "losses": 2.0,
+          "points": 241.08,
+          "weighted_score": 114.65,
+          "upset": false
+        },
+        {
+          "week": 2,
+          "wins": 0.0,
+          "losses": 2.0,
+          "points": 182.12,
+          "weighted_score": 77.0,
+          "upset": false
+        },
+        {
+          "week": 3,
+          "wins": 0.5,
+          "losses": 1.0,
+          "points": 261.18,
+          "weighted_score": 122.77,
+          "upset": false
+        },
+        {
+          "week": 4,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 283.08,
+          "weighted_score": 135.76,
+          "upset": false
+        },
+        {
+          "week": 5,
+          "wins": 0.0,
+          "losses": 2.0,
+          "points": 212.0,
+          "weighted_score": 103.98,
+          "upset": false
+        },
+        {
+          "week": 6,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 193.84,
+          "weighted_score": 91.15,
+          "upset": false
+        },
+        {
+          "week": 7,
+          "wins": 2.0,
+          "losses": 0.0,
+          "points": 228.1,
+          "weighted_score": 118.29,
+          "upset": false
+        },
+        {
+          "week": 8,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 218.06,
+          "weighted_score": 114.68,
+          "upset": false
+        },
+        {
+          "week": 9,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 235.94,
+          "weighted_score": 104.09,
+          "upset": false
+        },
+        {
+          "week": 10,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 245.02,
+          "weighted_score": 96.55,
+          "upset": false
+        },
+        {
+          "week": 11,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 192.3,
+          "weighted_score": 79.57,
+          "upset": false
+        },
+        {
+          "week": 12,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 200.22,
+          "weighted_score": 84.87,
+          "upset": false
+        },
+        {
+          "week": 13,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 169.26,
+          "weighted_score": 65.42,
+          "upset": false
+        },
+        {
+          "week": 14,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 216.48,
+          "weighted_score": 90.38,
+          "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 0.0,
+          "losses": 1.0,
+          "points": 72.7,
+          "weighted_score": 50.89,
+          "upset": false
         }
       ],
       "rank": 5,
-      "win_pct": 0.379,
-      "avg_points": 228.5,
-      "avg_weighted_score": 109.25,
+      "win_pct": 0.404,
+      "avg_points": 210.09,
+      "avg_weighted_score": 96.67,
       "is_playoff_seed": false,
       "seed": null
     }
@@ -695,14 +735,14 @@
       "expert_roster_id": 1,
       "beginner_name": "skylar9ook",
       "expert_name": "drakemayeluvr1",
-      "wins": 20.5,
+      "wins": 21.5,
       "losses": 9.0,
       "ties": 1.0,
-      "points_for": 3972.66,
-      "points_against": 3511.9,
-      "weighted_score_total": 2022.25,
+      "points_for": 4140.16,
+      "points_against": 3604.5,
+      "weighted_score_total": 2072.5,
       "upsets_total": 4,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -815,12 +855,20 @@
           "points": 300.02,
           "weighted_score": 151.26,
           "upset": true
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 0.0,
+          "points": 167.5,
+          "weighted_score": 50.25,
+          "upset": false
         }
       ],
       "rank": 1,
-      "win_pct": 0.695,
-      "avg_points": 283.76,
-      "avg_weighted_score": 144.45,
+      "win_pct": 0.705,
+      "avg_points": 276.01,
+      "avg_weighted_score": 138.17,
       "is_playoff_seed": true,
       "seed": 1
     },
@@ -831,14 +879,14 @@
       "expert_roster_id": 8,
       "beginner_name": "christineypoo",
       "expert_name": "clee4144",
-      "wins": 15.5,
-      "losses": 14.0,
+      "wins": 16.5,
+      "losses": 15.0,
       "ties": 0.0,
-      "points_for": 3496.2,
-      "points_against": 3260.4,
-      "weighted_score_total": 1703.23,
+      "points_for": 3729.68,
+      "points_against": 3508.9,
+      "weighted_score_total": 1829.63,
       "upsets_total": 3,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -951,12 +999,20 @@
           "points": 239.4,
           "weighted_score": 111.88,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 233.48,
+          "weighted_score": 126.4,
+          "upset": false
         }
       ],
       "rank": 3,
-      "win_pct": 0.525,
-      "avg_points": 249.73,
-      "avg_weighted_score": 121.66,
+      "win_pct": 0.524,
+      "avg_points": 248.65,
+      "avg_weighted_score": 121.98,
       "is_playoff_seed": true,
       "seed": 3
     },
@@ -967,14 +1023,14 @@
       "expert_roster_id": 9,
       "beginner_name": "davidleechy",
       "expert_name": "richardhermanto",
-      "wins": 17.5,
-      "losses": 12.0,
+      "wins": 18.5,
+      "losses": 13.0,
       "ties": 0.0,
-      "points_for": 3419.6,
-      "points_against": 3279.56,
-      "weighted_score_total": 1655.34,
+      "points_for": 3673.78,
+      "points_against": 3533.74,
+      "weighted_score_total": 1771.41,
       "upsets_total": 3,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -1087,12 +1143,20 @@
           "points": 234.4,
           "weighted_score": 110.09,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 254.18,
+          "weighted_score": 116.07,
+          "upset": false
         }
       ],
       "rank": 2,
-      "win_pct": 0.593,
-      "avg_points": 244.26,
-      "avg_weighted_score": 118.24,
+      "win_pct": 0.587,
+      "avg_points": 244.92,
+      "avg_weighted_score": 118.09,
       "is_playoff_seed": true,
       "seed": 2
     },
@@ -1103,14 +1167,14 @@
       "expert_roster_id": 4,
       "beginner_name": "bobop1",
       "expert_name": "zimiiiiiiii",
-      "wins": 11.0,
-      "losses": 18.0,
+      "wins": 12.0,
+      "losses": 19.0,
       "ties": 0.0,
-      "points_for": 3198.96,
-      "points_against": 3521.46,
-      "weighted_score_total": 1529.52,
+      "points_for": 3375.04,
+      "points_against": 3735.04,
+      "weighted_score_total": 1614.74,
       "upsets_total": 2,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -1223,14 +1287,22 @@
           "points": 243.68,
           "weighted_score": 115.06,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 1.0,
+          "losses": 1.0,
+          "points": 176.08,
+          "weighted_score": 85.22,
+          "upset": false
         }
       ],
-      "rank": 5,
-      "win_pct": 0.379,
-      "avg_points": 228.5,
-      "avg_weighted_score": 109.25,
-      "is_playoff_seed": false,
-      "seed": null
+      "rank": 4,
+      "win_pct": 0.387,
+      "avg_points": 225.0,
+      "avg_weighted_score": 107.65,
+      "is_playoff_seed": true,
+      "seed": 4
     },
     {
       "pair_id": 1,
@@ -1240,13 +1312,13 @@
       "beginner_name": "rachellee2",
       "expert_name": "jacky33",
       "wins": 11.5,
-      "losses": 16.0,
+      "losses": 17.0,
       "ties": 1.0,
-      "points_for": 3078.68,
-      "points_against": 3592.78,
-      "weighted_score_total": 1399.16,
+      "points_for": 3151.38,
+      "points_against": 3687.86,
+      "weighted_score_total": 1450.05,
       "upsets_total": 0,
-      "weeks_played": 14,
+      "weeks_played": 15,
       "weekly_history": [
         {
           "week": 1,
@@ -1359,14 +1431,22 @@
           "points": 216.48,
           "weighted_score": 90.38,
           "upset": false
+        },
+        {
+          "week": 15,
+          "wins": 0.0,
+          "losses": 1.0,
+          "points": 72.7,
+          "weighted_score": 50.89,
+          "upset": false
         }
       ],
-      "rank": 4,
-      "win_pct": 0.418,
-      "avg_points": 219.91,
-      "avg_weighted_score": 99.94,
-      "is_playoff_seed": true,
-      "seed": 4
+      "rank": 5,
+      "win_pct": 0.404,
+      "avg_points": 210.09,
+      "avg_weighted_score": 96.67,
+      "is_playoff_seed": false,
+      "seed": null
     }
   ],
   "beginner_leaderboard": [
@@ -1389,25 +1469,25 @@
       "name": "davidleechy",
       "team_name": "Team 10",
       "wins": 8.0,
-      "losses": 6.0,
+      "losses": 7.0,
       "ties": 0.0,
-      "points_for": 1573.64,
-      "points_against": 1625.96,
+      "points_for": 1673.18,
+      "points_against": 1780.6,
       "rank": 2,
-      "win_pct": 0.571
+      "win_pct": 0.533
     },
     {
       "roster_id": 7,
       "role": "beginner",
       "name": "christineypoo",
       "team_name": "Team 7",
-      "wins": 6.0,
+      "wins": 7.0,
       "losses": 8.0,
       "ties": 0.0,
-      "points_for": 1635.9,
-      "points_against": 1650.82,
+      "points_for": 1776.78,
+      "points_against": 1731.82,
       "rank": 3,
-      "win_pct": 0.429
+      "win_pct": 0.467
     },
     {
       "roster_id": 2,
@@ -1415,12 +1495,12 @@
       "name": "bobop1",
       "team_name": "Team 2",
       "wins": 3.0,
-      "losses": 11.0,
+      "losses": 12.0,
       "ties": 0.0,
-      "points_for": 1424.58,
-      "points_against": 1816.32,
+      "points_for": 1505.58,
+      "points_against": 1957.2,
       "rank": 4,
-      "win_pct": 0.214
+      "win_pct": 0.2
     },
     {
       "roster_id": 5,
@@ -1428,12 +1508,12 @@
       "name": "rachellee2",
       "team_name": "Team 5",
       "wins": 2.0,
-      "losses": 12.0,
+      "losses": 13.0,
       "ties": 0.0,
-      "points_for": 1188.92,
-      "points_against": 1875.84,
+      "points_for": 1261.62,
+      "points_against": 1970.92,
       "rank": 5,
-      "win_pct": 0.143
+      "win_pct": 0.133
     }
   ],
   "mentor_leaderboard": [
@@ -1451,56 +1531,56 @@
       "win_pct": 0.655
     },
     {
-      "roster_id": 8,
-      "role": "expert",
-      "name": "clee4144",
-      "team_name": "Team 8",
-      "wins": 8.0,
-      "losses": 6.0,
-      "ties": 0.0,
-      "points_for": 1860.3,
-      "points_against": 1609.58,
-      "rank": 2,
-      "win_pct": 0.571
-    },
-    {
       "roster_id": 9,
       "role": "expert",
       "name": "richardhermanto",
       "team_name": "Team 9",
-      "wins": 8.0,
+      "wins": 9.0,
       "losses": 6.0,
       "ties": 0.0,
-      "points_for": 1845.96,
-      "points_against": 1653.6,
-      "rank": 3,
-      "win_pct": 0.571
+      "points_for": 2000.6,
+      "points_against": 1753.14,
+      "rank": 2,
+      "win_pct": 0.6
     },
     {
       "roster_id": 1,
       "role": "expert",
       "name": "drakemayeluvr1",
       "team_name": "drakemaye",
-      "wins": 7.5,
+      "wins": 8.5,
       "losses": 6.0,
       "ties": 1.0,
-      "points_for": 1896.54,
-      "points_against": 1779.1,
+      "points_for": 2064.04,
+      "points_against": 1871.7,
+      "rank": 3,
+      "win_pct": 0.548
+    },
+    {
+      "roster_id": 8,
+      "role": "expert",
+      "name": "clee4144",
+      "team_name": "Team 8",
+      "wins": 8.0,
+      "losses": 7.0,
+      "ties": 0.0,
+      "points_for": 1952.9,
+      "points_against": 1777.08,
       "rank": 4,
-      "win_pct": 0.517
+      "win_pct": 0.533
     },
     {
       "roster_id": 4,
       "role": "expert",
       "name": "zimiiiiiiii",
       "team_name": "Gattouz\u2019s Left Nut",
-      "wins": 7.0,
+      "wins": 8.0,
       "losses": 7.0,
       "ties": 0.0,
-      "points_for": 1774.38,
-      "points_against": 1705.14,
+      "points_for": 1869.46,
+      "points_against": 1777.84,
       "rank": 5,
-      "win_pct": 0.5
+      "win_pct": 0.533
     }
   ],
   "playoffs_preview": {
@@ -1512,14 +1592,14 @@
         "expert_roster_id": 1,
         "beginner_name": "skylar9ook",
         "expert_name": "drakemayeluvr1",
-        "wins": 20.5,
+        "wins": 21.5,
         "losses": 9.0,
         "ties": 1.0,
-        "points_for": 3972.66,
-        "points_against": 3511.9,
-        "weighted_score_total": 2022.25,
+        "points_for": 4140.16,
+        "points_against": 3604.5,
+        "weighted_score_total": 2072.5,
         "upsets_total": 4,
-        "weeks_played": 14,
+        "weeks_played": 15,
         "weekly_history": [
           {
             "week": 1,
@@ -1632,148 +1712,164 @@
             "points": 300.02,
             "weighted_score": 151.26,
             "upset": true
+          },
+          {
+            "week": 15,
+            "wins": 1.0,
+            "losses": 0.0,
+            "points": 167.5,
+            "weighted_score": 50.25,
+            "upset": false
           }
         ],
         "rank": 1,
-        "win_pct": 0.695,
-        "avg_points": 283.76,
-        "avg_weighted_score": 144.45,
+        "win_pct": 0.705,
+        "avg_points": 276.01,
+        "avg_weighted_score": 138.17,
         "is_playoff_seed": true,
         "seed": 1
       },
       "seed_low": {
-        "pair_id": 1,
-        "pair_name": "jacky33 & rachellee2",
-        "beginner_roster_id": 5,
-        "expert_roster_id": 6,
-        "beginner_name": "rachellee2",
-        "expert_name": "jacky33",
-        "wins": 11.5,
-        "losses": 16.0,
-        "ties": 1.0,
-        "points_for": 3078.68,
-        "points_against": 3592.78,
-        "weighted_score_total": 1399.16,
-        "upsets_total": 0,
-        "weeks_played": 14,
+        "pair_id": 5,
+        "pair_name": "bobop & zimi",
+        "beginner_roster_id": 2,
+        "expert_roster_id": 4,
+        "beginner_name": "bobop1",
+        "expert_name": "zimiiiiiiii",
+        "wins": 12.0,
+        "losses": 19.0,
+        "ties": 0.0,
+        "points_for": 3375.04,
+        "points_against": 3735.04,
+        "weighted_score_total": 1614.74,
+        "upsets_total": 2,
+        "weeks_played": 15,
         "weekly_history": [
           {
             "week": 1,
-            "wins": 0.0,
-            "losses": 2.0,
-            "points": 241.08,
-            "weighted_score": 114.65,
+            "wins": 1.0,
+            "losses": 1.0,
+            "points": 227.78,
+            "weighted_score": 121.86,
             "upset": false
           },
           {
             "week": 2,
-            "wins": 0.0,
-            "losses": 2.0,
-            "points": 182.12,
-            "weighted_score": 77.0,
+            "wins": 1.0,
+            "losses": 1.0,
+            "points": 250.44,
+            "weighted_score": 119.12,
             "upset": false
           },
           {
             "week": 3,
-            "wins": 0.5,
+            "wins": 1.0,
             "losses": 1.0,
-            "points": 261.18,
-            "weighted_score": 122.77,
+            "points": 232.46,
+            "weighted_score": 113.45,
             "upset": false
           },
           {
             "week": 4,
             "wins": 1.0,
             "losses": 1.0,
-            "points": 283.08,
-            "weighted_score": 135.76,
+            "points": 246.44,
+            "weighted_score": 120.98,
             "upset": false
           },
           {
             "week": 5,
-            "wins": 0.0,
-            "losses": 2.0,
-            "points": 212.0,
-            "weighted_score": 103.98,
-            "upset": false
+            "wins": 1.5,
+            "losses": 1.0,
+            "points": 268.46,
+            "weighted_score": 141.18,
+            "upset": true
           },
           {
             "week": 6,
-            "wins": 1.0,
+            "wins": 1.5,
             "losses": 1.0,
-            "points": 193.84,
-            "weighted_score": 91.15,
-            "upset": false
+            "points": 218.16,
+            "weighted_score": 112.77,
+            "upset": true
           },
           {
             "week": 7,
-            "wins": 2.0,
-            "losses": 0.0,
-            "points": 228.1,
-            "weighted_score": 118.29,
+            "wins": 1.0,
+            "losses": 1.0,
+            "points": 257.32,
+            "weighted_score": 118.32,
             "upset": false
           },
           {
             "week": 8,
             "wins": 1.0,
             "losses": 1.0,
-            "points": 218.06,
-            "weighted_score": 114.68,
+            "points": 223.78,
+            "weighted_score": 110.57,
             "upset": false
           },
           {
             "week": 9,
             "wins": 1.0,
             "losses": 1.0,
-            "points": 235.94,
-            "weighted_score": 104.09,
+            "points": 197.74,
+            "weighted_score": 85.76,
             "upset": false
           },
           {
             "week": 10,
             "wins": 1.0,
             "losses": 1.0,
-            "points": 245.02,
-            "weighted_score": 96.55,
+            "points": 263.02,
+            "weighted_score": 107.79,
             "upset": false
           },
           {
             "week": 11,
-            "wins": 1.0,
-            "losses": 1.0,
-            "points": 192.3,
-            "weighted_score": 79.57,
+            "wins": 0.0,
+            "losses": 2.0,
+            "points": 146.7,
+            "weighted_score": 66.45,
             "upset": false
           },
           {
             "week": 12,
-            "wins": 1.0,
-            "losses": 1.0,
-            "points": 200.22,
-            "weighted_score": 84.87,
+            "wins": 0.0,
+            "losses": 2.0,
+            "points": 267.34,
+            "weighted_score": 127.32,
             "upset": false
           },
           {
             "week": 13,
-            "wins": 1.0,
-            "losses": 1.0,
-            "points": 169.26,
-            "weighted_score": 65.42,
+            "wins": 0.0,
+            "losses": 2.0,
+            "points": 155.64,
+            "weighted_score": 68.89,
             "upset": false
           },
           {
             "week": 14,
+            "wins": 0.0,
+            "losses": 2.0,
+            "points": 243.68,
+            "weighted_score": 115.06,
+            "upset": false
+          },
+          {
+            "week": 15,
             "wins": 1.0,
             "losses": 1.0,
-            "points": 216.48,
-            "weighted_score": 90.38,
+            "points": 176.08,
+            "weighted_score": 85.22,
             "upset": false
           }
         ],
         "rank": 4,
-        "win_pct": 0.418,
-        "avg_points": 219.91,
-        "avg_weighted_score": 99.94,
+        "win_pct": 0.387,
+        "avg_points": 225.0,
+        "avg_weighted_score": 107.65,
         "is_playoff_seed": true,
         "seed": 4
       }
@@ -1786,14 +1882,14 @@
         "expert_roster_id": 9,
         "beginner_name": "davidleechy",
         "expert_name": "richardhermanto",
-        "wins": 17.5,
-        "losses": 12.0,
+        "wins": 18.5,
+        "losses": 13.0,
         "ties": 0.0,
-        "points_for": 3419.6,
-        "points_against": 3279.56,
-        "weighted_score_total": 1655.34,
+        "points_for": 3673.78,
+        "points_against": 3533.74,
+        "weighted_score_total": 1771.41,
         "upsets_total": 3,
-        "weeks_played": 14,
+        "weeks_played": 15,
         "weekly_history": [
           {
             "week": 1,
@@ -1906,12 +2002,20 @@
             "points": 234.4,
             "weighted_score": 110.09,
             "upset": false
+          },
+          {
+            "week": 15,
+            "wins": 1.0,
+            "losses": 1.0,
+            "points": 254.18,
+            "weighted_score": 116.07,
+            "upset": false
           }
         ],
         "rank": 2,
-        "win_pct": 0.593,
-        "avg_points": 244.26,
-        "avg_weighted_score": 118.24,
+        "win_pct": 0.587,
+        "avg_points": 244.92,
+        "avg_weighted_score": 118.09,
         "is_playoff_seed": true,
         "seed": 2
       },
@@ -1922,14 +2026,14 @@
         "expert_roster_id": 8,
         "beginner_name": "christineypoo",
         "expert_name": "clee4144",
-        "wins": 15.5,
-        "losses": 14.0,
+        "wins": 16.5,
+        "losses": 15.0,
         "ties": 0.0,
-        "points_for": 3496.2,
-        "points_against": 3260.4,
-        "weighted_score_total": 1703.23,
+        "points_for": 3729.68,
+        "points_against": 3508.9,
+        "weighted_score_total": 1829.63,
         "upsets_total": 3,
-        "weeks_played": 14,
+        "weeks_played": 15,
         "weekly_history": [
           {
             "week": 1,
@@ -2042,12 +2146,20 @@
             "points": 239.4,
             "weighted_score": 111.88,
             "upset": false
+          },
+          {
+            "week": 15,
+            "wins": 1.0,
+            "losses": 1.0,
+            "points": 233.48,
+            "weighted_score": 126.4,
+            "upset": false
           }
         ],
         "rank": 3,
-        "win_pct": 0.525,
-        "avg_points": 249.73,
-        "avg_weighted_score": 121.66,
+        "win_pct": 0.524,
+        "avg_points": 248.65,
+        "avg_weighted_score": 121.98,
         "is_playoff_seed": true,
         "seed": 3
       }
@@ -7208,251 +7320,328 @@
     },
     {
       "week": 15,
-      "is_unplayed": true,
+      "is_unplayed": false,
       "matchup_games": [
         {
-          "matchup_id": 5,
+          "matchup_id": 2,
           "team1": {
             "roster_id": 1,
             "name": "drakemayeluvr1",
             "role": "expert",
-            "points": 0.0,
-            "win": 0.0,
-            "win_credited": 0.0,
-            "upset": false
-          },
-          "team2": {
-            "roster_id": 4,
-            "name": "zimiiiiiiii",
-            "role": "expert",
-            "points": 0.0,
-            "win": 0.0,
-            "win_credited": 0.0,
-            "upset": false
-          },
-          "margin": 0.0,
-          "is_upset": false,
-          "upset_winner": null
-        },
-        {
-          "matchup_id": 4,
-          "team1": {
-            "roster_id": 2,
-            "name": "bobop1",
-            "role": "beginner",
-            "points": 0.0,
-            "win": 0.0,
-            "win_credited": 0.0,
-            "upset": false
-          },
-          "team2": {
-            "roster_id": 9,
-            "name": "richardhermanto",
-            "role": "expert",
-            "points": 0.0,
-            "win": 0.0,
-            "win_credited": 0.0,
-            "upset": false
-          },
-          "margin": 0.0,
-          "is_upset": false,
-          "upset_winner": null
-        },
-        {
-          "matchup_id": 3,
-          "team1": {
-            "roster_id": 3,
-            "name": "skylar9ook",
-            "role": "beginner",
-            "points": 0.0,
-            "win": 0.0,
-            "win_credited": 0.0,
+            "points": 167.5,
+            "win": 1.0,
+            "win_credited": 1.0,
             "upset": false
           },
           "team2": {
             "roster_id": 8,
             "name": "clee4144",
             "role": "expert",
-            "points": 0.0,
+            "points": 92.6,
             "win": 0.0,
             "win_credited": 0.0,
             "upset": false
           },
-          "margin": 0.0,
+          "margin": 74.9,
           "is_upset": false,
           "upset_winner": null
         },
         {
-          "matchup_id": 2,
+          "matchup_id": 5,
           "team1": {
-            "roster_id": 5,
-            "name": "rachellee2",
+            "roster_id": 2,
+            "name": "bobop1",
             "role": "beginner",
-            "points": 0.0,
+            "points": 81.0,
             "win": 0.0,
             "win_credited": 0.0,
             "upset": false
           },
           "team2": {
-            "roster_id": 6,
-            "name": "jacky33",
+            "roster_id": 7,
+            "name": "christineypoo",
+            "role": "beginner",
+            "points": 140.88,
+            "win": 1.0,
+            "win_credited": 1.0,
+            "upset": false
+          },
+          "margin": 59.88,
+          "is_upset": false,
+          "upset_winner": null
+        },
+        {
+          "matchup_id": 4,
+          "team1": {
+            "roster_id": 4,
+            "name": "zimiiiiiiii",
             "role": "expert",
-            "points": 0.0,
+            "points": 95.08,
+            "win": 1.0,
+            "win_credited": 1.0,
+            "upset": false
+          },
+          "team2": {
+            "roster_id": 5,
+            "name": "rachellee2",
+            "role": "beginner",
+            "points": 72.7,
             "win": 0.0,
             "win_credited": 0.0,
             "upset": false
           },
-          "margin": 0.0,
+          "margin": 22.38,
           "is_upset": false,
           "upset_winner": null
         },
         {
           "matchup_id": 1,
           "team1": {
-            "roster_id": 7,
-            "name": "christineypoo",
-            "role": "beginner",
-            "points": 0.0,
-            "win": 0.0,
-            "win_credited": 0.0,
+            "roster_id": 9,
+            "name": "richardhermanto",
+            "role": "expert",
+            "points": 154.64,
+            "win": 1.0,
+            "win_credited": 1.0,
             "upset": false
           },
           "team2": {
             "roster_id": 10,
             "name": "davidleechy",
             "role": "beginner",
-            "points": 0.0,
+            "points": 99.54,
             "win": 0.0,
             "win_credited": 0.0,
             "upset": false
           },
-          "margin": 0.0,
+          "margin": 55.1,
           "is_upset": false,
           "upset_winner": null
         }
       ],
       "individual_results": {
         "1": {
-          "points": 0.0,
-          "opponent_roster_id": 4,
-          "opponent_points": 0.0,
-          "opponent_role": "expert",
-          "win": 0.0,
-          "loss": 0.0,
-          "tie": 0.0,
-          "win_credited": 0.0,
-          "upset": false,
-          "margin": 0.0
-        },
-        "4": {
-          "points": 0.0,
-          "opponent_roster_id": 1,
-          "opponent_points": 0.0,
-          "opponent_role": "expert",
-          "win": 0.0,
-          "loss": 0.0,
-          "tie": 0.0,
-          "win_credited": 0.0,
-          "upset": false,
-          "margin": 0.0
-        },
-        "2": {
-          "points": 0.0,
-          "opponent_roster_id": 9,
-          "opponent_points": 0.0,
-          "opponent_role": "expert",
-          "win": 0.0,
-          "loss": 0.0,
-          "tie": 0.0,
-          "win_credited": 0.0,
-          "upset": false,
-          "margin": 0.0
-        },
-        "9": {
-          "points": 0.0,
-          "opponent_roster_id": 2,
-          "opponent_points": 0.0,
-          "opponent_role": "beginner",
-          "win": 0.0,
-          "loss": 0.0,
-          "tie": 0.0,
-          "win_credited": 0.0,
-          "upset": false,
-          "margin": 0.0
-        },
-        "3": {
-          "points": 0.0,
+          "points": 167.5,
           "opponent_roster_id": 8,
-          "opponent_points": 0.0,
+          "opponent_points": 92.6,
           "opponent_role": "expert",
-          "win": 0.0,
+          "win": 1.0,
           "loss": 0.0,
           "tie": 0.0,
-          "win_credited": 0.0,
+          "win_credited": 1.0,
           "upset": false,
-          "margin": 0.0
+          "margin": 74.9
         },
         "8": {
-          "points": 0.0,
-          "opponent_roster_id": 3,
-          "opponent_points": 0.0,
-          "opponent_role": "beginner",
-          "win": 0.0,
-          "loss": 0.0,
-          "tie": 0.0,
-          "win_credited": 0.0,
-          "upset": false,
-          "margin": 0.0
-        },
-        "5": {
-          "points": 0.0,
-          "opponent_roster_id": 6,
-          "opponent_points": 0.0,
+          "points": 92.6,
+          "opponent_roster_id": 1,
+          "opponent_points": 167.5,
           "opponent_role": "expert",
           "win": 0.0,
-          "loss": 0.0,
+          "loss": 1.0,
           "tie": 0.0,
           "win_credited": 0.0,
           "upset": false,
-          "margin": 0.0
+          "margin": 74.9
         },
-        "6": {
-          "points": 0.0,
-          "opponent_roster_id": 5,
-          "opponent_points": 0.0,
+        "2": {
+          "points": 81.0,
+          "opponent_roster_id": 7,
+          "opponent_points": 140.88,
           "opponent_role": "beginner",
           "win": 0.0,
-          "loss": 0.0,
+          "loss": 1.0,
           "tie": 0.0,
           "win_credited": 0.0,
           "upset": false,
-          "margin": 0.0
+          "margin": 59.88
         },
         "7": {
-          "points": 0.0,
-          "opponent_roster_id": 10,
-          "opponent_points": 0.0,
+          "points": 140.88,
+          "opponent_roster_id": 2,
+          "opponent_points": 81.0,
           "opponent_role": "beginner",
-          "win": 0.0,
+          "win": 1.0,
           "loss": 0.0,
+          "tie": 0.0,
+          "win_credited": 1.0,
+          "upset": false,
+          "margin": 59.88
+        },
+        "4": {
+          "points": 95.08,
+          "opponent_roster_id": 5,
+          "opponent_points": 72.7,
+          "opponent_role": "beginner",
+          "win": 1.0,
+          "loss": 0.0,
+          "tie": 0.0,
+          "win_credited": 1.0,
+          "upset": false,
+          "margin": 22.38
+        },
+        "5": {
+          "points": 72.7,
+          "opponent_roster_id": 4,
+          "opponent_points": 95.08,
+          "opponent_role": "expert",
+          "win": 0.0,
+          "loss": 1.0,
           "tie": 0.0,
           "win_credited": 0.0,
           "upset": false,
-          "margin": 0.0
+          "margin": 22.38
+        },
+        "9": {
+          "points": 154.64,
+          "opponent_roster_id": 10,
+          "opponent_points": 99.54,
+          "opponent_role": "beginner",
+          "win": 1.0,
+          "loss": 0.0,
+          "tie": 0.0,
+          "win_credited": 1.0,
+          "upset": false,
+          "margin": 55.1
         },
         "10": {
-          "points": 0.0,
-          "opponent_roster_id": 7,
-          "opponent_points": 0.0,
-          "opponent_role": "beginner",
+          "points": 99.54,
+          "opponent_roster_id": 9,
+          "opponent_points": 154.64,
+          "opponent_role": "expert",
           "win": 0.0,
-          "loss": 0.0,
+          "loss": 1.0,
           "tie": 0.0,
           "win_credited": 0.0,
           "upset": false,
-          "margin": 0.0
+          "margin": 55.1
         }
       },
+      "pair_results": [
+        {
+          "pair_id": 1,
+          "pair_name": "jacky33 & rachellee2",
+          "beginner_roster_id": 5,
+          "expert_roster_id": 6,
+          "beginner_name": "rachellee2",
+          "expert_name": "jacky33",
+          "beginner_points": 72.7,
+          "expert_points": 0.0,
+          "beginner_upset": false,
+          "combined_points": 72.7,
+          "opponent_points": 95.08,
+          "wins": 0.0,
+          "losses": 1.0,
+          "ties": 0.0,
+          "weighted_score": 50.89,
+          "upsets_count": 0
+        },
+        {
+          "pair_id": 2,
+          "pair_name": "davidleechy & richardhermanto",
+          "beginner_roster_id": 10,
+          "expert_roster_id": 9,
+          "beginner_name": "davidleechy",
+          "expert_name": "richardhermanto",
+          "beginner_points": 99.54,
+          "expert_points": 154.64,
+          "beginner_upset": false,
+          "combined_points": 254.18,
+          "opponent_points": 254.18,
+          "wins": 1.0,
+          "losses": 1.0,
+          "ties": 0.0,
+          "weighted_score": 116.07,
+          "upsets_count": 0
+        },
+        {
+          "pair_id": 3,
+          "pair_name": "skylar & eunchaeluvr",
+          "beginner_roster_id": 3,
+          "expert_roster_id": 1,
+          "beginner_name": "skylar9ook",
+          "expert_name": "drakemayeluvr1",
+          "beginner_points": 0.0,
+          "expert_points": 167.5,
+          "beginner_upset": false,
+          "combined_points": 167.5,
+          "opponent_points": 92.6,
+          "wins": 1.0,
+          "losses": 0.0,
+          "ties": 0.0,
+          "weighted_score": 50.25,
+          "upsets_count": 0
+        },
+        {
+          "pair_id": 4,
+          "pair_name": "clee4144 & christineypoo",
+          "beginner_roster_id": 7,
+          "expert_roster_id": 8,
+          "beginner_name": "christineypoo",
+          "expert_name": "clee4144",
+          "beginner_points": 140.88,
+          "expert_points": 92.6,
+          "beginner_upset": false,
+          "combined_points": 233.48,
+          "opponent_points": 248.5,
+          "wins": 1.0,
+          "losses": 1.0,
+          "ties": 0.0,
+          "weighted_score": 126.4,
+          "upsets_count": 0
+        },
+        {
+          "pair_id": 5,
+          "pair_name": "bobop & zimi",
+          "beginner_roster_id": 2,
+          "expert_roster_id": 4,
+          "beginner_name": "bobop1",
+          "expert_name": "zimiiiiiiii",
+          "beginner_points": 81.0,
+          "expert_points": 95.08,
+          "beginner_upset": false,
+          "combined_points": 176.08,
+          "opponent_points": 213.58,
+          "wins": 1.0,
+          "losses": 1.0,
+          "ties": 0.0,
+          "weighted_score": 85.22,
+          "upsets_count": 0
+        }
+      ],
+      "awards": {
+        "highest_combined_score": {
+          "title": "Highest Combined Score",
+          "winner": "davidleechy & richardhermanto",
+          "score": 254.18,
+          "detail": "davidleechy (99.54 pts) + richardhermanto (154.64 pts)"
+        },
+        "biggest_blowout": {
+          "title": "Biggest Blowout",
+          "winner": "drakemayeluvr1",
+          "loser": "clee4144",
+          "margin": 74.9,
+          "detail": "167.5 to 92.6 (+74.9 margin)"
+        },
+        "closest_match": {
+          "title": "Closest Match",
+          "winner": "zimiiiiiiii",
+          "loser": "rachellee2",
+          "margin": 22.38,
+          "detail": "95.08 to 72.7 (separated by only 22.38 pts!)"
+        },
+        "best_upset": {
+          "title": "Best Upset",
+          "winner": "None",
+          "detail": "No beginner upsets occurred this week."
+        }
+      }
+    },
+    {
+      "week": 16,
+      "is_unplayed": true,
+      "matchup_games": [],
+      "individual_results": {},
       "pair_results": [
         {
           "pair_id": 1,
